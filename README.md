@@ -147,13 +147,6 @@ from the fitted models:
 | 6. Piecewise (region-based) models | Interactive region outlining, per-region polynomial fitting with boundary continuity, residual evaluation |
 | 7. Georeferencing | Resampling (nearest / bilinear / bicubic) of the raw image onto a ground-coordinate grid |
 
-## Study area
-
-The scene covers a coastal strip in northeastern Iran, along the Caspian
-Sea, including agricultural land, a built-up area, and open desert/plain
-terrain — a mix that makes the difference between a single global model
-and per-region local models easy to see.
-
 ## Author
 
 Farshid Dabestani, M.Sc. student in Remote Sensing,
